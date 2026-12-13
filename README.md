@@ -1,167 +1,73 @@
-Hi! My name is Reynaldo Damian! <img src="https://media.tenor.com/TyhWL7gJwPgAAAAj/peppo-dance.gif" width="60"
-    height="60">
-========================================================================================================================================
+<div align="center">
 
-Fullstack Developer
--------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A4D8C,100:D97757&height=170&section=header&text=Reynaldo%20Damian&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%7C%20ERP%20Industrial&descAlignY=58&descSize=18" width="100%" alt="Reynaldo Damian" />
 
-Enthusiastic about emerging technologies and constantly striving to learn and evolve!
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3500&pause=900&color=D97757&center=true&vCenter=true&width=700&lines=ERP+industrial+em+GeneXus;SQL+Server+%2B+MySQL+%2B+Python;Fiscal+brasileiro%3A+NF-e%2C+CT-e%2C+reforma+tribut%C3%A1ria;Desenvolvimento+assistido+por+IA+com+Claude+Code" alt="Typing SVG" />
 
-* 🌍  I'm based in São Paulo
-* ✉️  You can contact me at [reydamaral@gmail.com](mailto:reydamaral@gmail.com)
-* 🧠  I'm learning Python and SQL
-* 🤝  I'm open to collaborating on Projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reynaldo-damian-872351184/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reydamaral@gmail.com)
 
-<a href="https://www.x.com/thedamianrey" target="_blank" rel="noreferrer"><img
-        src="https://img.shields.io/twitter/follow/thedamianrey?logo=twitter&style=for-the-badge&color=ef4444&labelColor=1c1917" /></a>
-
-## Skills
-
-### Languages
-<div style="display: flex; align-items: center; gap: 10px; margin-left: 7px;"">
-    <a href=" https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img
-        src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg"
-        width="36" height="36" alt="HTML5" /></a>
-    <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg"
-            width="36" height="36" alt="CSS3" /></a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg"
-            width="36" height="36" alt="JavaScript" /></a>
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img 
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" 
-            width="36" height="36" alt="React" /></a>
-    <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg"
-            width="36" height="36" alt="PHP" /></a>
-    <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg"
-            width="36" height="36" alt="Bootstrap" /></a>
-    <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg"
-            width="36" height="36" alt="Python" /></a>
-    <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg"
-            width="36" height="36" alt="C++" /></a>
-    <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg"
-            width="36" height="36" alt="C#" /></a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg"
-            width="36" height="36" alt="Git" /></a>
 </div>
 
+## Sobre mim
 
-### Backend and Databases
-<div style="display: flex; align-items: center; gap: 10px; margin-left: 10px;"">
-<a href=" https://www.mysql.com/" target="_blank" rel="noreferrer"><img
-        src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg"
-        width="36" height="36" alt="MySQL" /></a>
-    <a href="https://www.microsoft.com/pt-br/sql-server" target="_blank" rel="noreferrer"><img
-            src="https://cdn.worldvectorlogo.com/logos/microsoft-sql-server-1.svg" width="36" height="36"
-            alt="Amazon Web Services" /></a>
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg"
-            width="36" height="36" alt="MongoDB" /></a>
-    <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg"
-            width="36" height="36" alt="SQL Server" /></a>
-    <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg"
-            width="36" height="36" alt="PostgreSQL" /></a>
-    <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img
-            src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" 
-            width="36" height="36" alt="NodeJS" /></a>
-</div>
+Desenvolvo e mantenho um ERP industrial em GeneXus na **UmPontoDois**, voltado principalmente para fabricantes de brinquedos. Levanto os requisitos direto com o cliente, defino a solução e entrego de ponta a ponta.
 
-### Editors
-<div style="display: flex; align-items: center; gap: 10px; margin-left: 7px;">
-    <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg"
-            width="36" height="36" alt="VS Code" style="fill: blue;" /></a>
-    <a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg"
-            width="36" height="36" alt="Sublime Text" style="fill: blue;" />
-    </a>
-</div>
+- 🏭 **ERP industrial:** expedição, estoque, faturamento, importação de XML de compra e CT-e com lançamentos automáticos
+- 🧾 **Fiscal brasileiro:** NF-e, CT-e, MDF-e, CFOP, CST/CSOSN, ICMS, IPI, PIS/COFINS e reforma tributária
+- 🤖 **IA no dia a dia:** uso o **Claude Code** diariamente, com uma skill própria para GeneXus 8 que documenta as armadilhas da plataforma
+- 🎓 Tecnólogo em ADS (CEUNSP, 2025) · **GeneXus 18 Junior Analyst** (certificação oficial, 2024)
+- 📍 Laranjal Paulista, SP
+
+## Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 [validador-xml-fiscal](https://github.com/damianrey/validador-xml-fiscal)
+Diagnóstico **offline** de XMLs de NF-e, NFC-e e CT-e. Aponta o que está errado, onde e por quê, com o código de rejeição da SEFAZ e a fonte oficial (XSD, NT ou MOC). *Em desenvolvimento.*
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ [DBKeeper](https://github.com/damianrey/DBKeeper)
+Backups agendados de **SQL Server** e **MySQL** na bandeja do Windows, com verificação de cada backup, retenção automática, restauração guiada e modo linha de comando.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [Kriterion](https://github.com/damianrey/kriterion)
+Comparador de investimentos: renda fixa, ações do Brasil e dos EUA, FIIs e ETFs, com nota de 0 a 100 explicada indicador por indicador, a partir de dados da CVM, B3, SEC e Banco Central. [Ver demo →](https://kriterion-gamma.vercel.app)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎧 [refrain](https://github.com/damianrey/refrain)
+Suas músicas, álbuns e artistas mais ouvidos no Spotify, com player no navegador. [Ver demo →](https://refrain-app.vercel.app/)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![OAuth](https://img.shields.io/badge/OAuth_2.0_PKCE-555?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+## Tecnologias
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GeneXus-0A4D8C?style=for-the-badge" height="48" alt="GeneXus" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=py,mysql" alt="Python, MySQL" /><img src="assets/sqlserver.svg" alt="SQL Server" /><img src="https://skillicons.dev/icons?i=ts,react,cs,git,vscode" alt="TypeScript, React, C#, Git, VS Code" />
+  <br />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
 
-
-### Socials
-<div style="display: flex; align-items: center; gap: 10px; margin-left: 10px;">
-    <a href="https://discord.com/users/rey0875" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg"
-                width="32" height="32" />
-        </picture>
-    </a><a href="https://www.facebook.com/thedamianrey" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg"
-                width="32" height="32" />
-        </picture>
-    </a><a href="https://www.github.com/damianrey" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg"
-                width="32" height="32" />
-        </picture>
-    </a><a href="http://www.instagram.com/reeyminem" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg"
-                width="32" height="32" />
-        </picture>
-    </a><a href="https://www.linkedin.com/in/reynaldo-damian-872351184/" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg"
-                width="32" height="32" />
-        </picture>
-    </a><a href="https://www.stackoverflow.com/users/24293259/reynaldo-damian" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg"
-                width="32" height="32" />
-        </picture>
-    </a><a href="https://www.x.com/thedamianrey" target="_blank" rel="noreferrer">
-        <picture>
-            <source media="(prefers-color-scheme:)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" />
-            <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" />
-            <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg"
-                width="32" height="32" />
-        </picture>
-    </a>
-</div>
-
-### Badges
-
-#### My GitHub Stats
-<div style="display: flex; align-items: center; gap: 10px; margin-left: 10px;">
-    <a href="http://www.github.com/damianrey"><img
-            src="https://github-readme-stats.vercel.app/api?username=damianrey&show_icons=true&hide=&count_private=true&title_color=ef4444&text_color=ffffff&icon_color=ef4444&bg_color=1c1917&hide_border=true&show_icons=true"
-            alt="damianrey's GitHub stats" /></a> <a href="https://github.com/damianrey" align="left"><img
-            src="https://github-readme-stats.vercel.app/api/top-langs/?username=damianrey&langs_count=10&title_color=ef4444&text_color=ffffff&icon_color=ef4444&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages"
-            alt="Top Languages" /></a>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:0A4D8C&height=100&section=footer" width="100%" alt="" />
