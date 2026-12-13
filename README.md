@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A4D8C,100:D97757&height=170&section=header&text=Reynaldo%20Damian&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%7C%20ERP%20Industrial&descAlignY=58&descSize=18" width="100%" alt="Reynaldo Damian" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3500&pause=900&color=D97757&center=true&vCenter=true&width=700&lines=ERP+industrial+em+GeneXus;SQL+Server+%2B+MySQL+%2B+Python;Fiscal+brasileiro%3A+NF-e%2C+CT-e%2C+reforma+tribut%C3%A1ria;Desenvolvimento+assistido+por+IA+com+Claude+Code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3500&pause=900&color=D97757&center=true&vCenter=true&width=700&lines=ERP+industrial+em+GeneXus;SQL+Server+%2B+MySQL+%2B+Python;Fiscal%3A+NF-e%2C+CT-e+e+IBS%2FCBS+da+reforma+tribut%C3%A1ria;Desenvolvimento+assistido+por+IA+com+Claude+Code" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reynaldo-damian-872351184/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reydamaral@gmail.com)
@@ -14,7 +14,7 @@
 Desenvolvo e mantenho um ERP industrial em GeneXus na **UmPontoDois**, voltado principalmente para fabricantes de brinquedos. Levanto os requisitos direto com o cliente, defino a solução e entrego de ponta a ponta.
 
 - 🏭 **ERP industrial:** expedição, estoque, faturamento, importação de XML de compra e CT-e com lançamentos automáticos
-- 🧾 **Fiscal brasileiro:** NF-e, CT-e, MDF-e, CFOP, CST/CSOSN, ICMS, IPI, PIS/COFINS e reforma tributária
+- 🧾 **Fiscal brasileiro:** documentos fiscais eletrônicos (NF-e, NFC-e, CT-e, MDF-e), parametrização tributária de ICMS, IPI e PIS/COFINS (NCM, CFOP, CST/CSOSN), rejeições da SEFAZ e IBS/CBS da reforma tributária
 - 🤖 **IA no dia a dia:** uso o **Claude Code** diariamente, com uma skill própria para GeneXus 8 que documenta as armadilhas da plataforma
 - 🎓 Tecnólogo em ADS (CEUNSP, 2025) · **GeneXus 18 Junior Analyst** (certificação oficial, 2024)
 - 📍 Laranjal Paulista, SP
