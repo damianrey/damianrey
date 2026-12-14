@@ -15,7 +15,7 @@ Desenvolvo e mantenho um ERP industrial em GeneXus na **UmPontoDois**, voltado p
 
 - 🏭 **ERP industrial:** expedição, estoque, faturamento, importação de XML de compra e CT-e com lançamentos automáticos
 - 🧾 **Fiscal brasileiro:** documentos fiscais eletrônicos (NF-e, NFC-e, CT-e, MDF-e), parametrização tributária de ICMS, IPI e PIS/COFINS (NCM, CFOP, CST/CSOSN), rejeições da SEFAZ e IBS/CBS da reforma tributária
-- 🤖 **IA no dia a dia:** uso o **Claude Code** diariamente, com uma skill própria para GeneXus 8 que documenta as armadilhas da plataforma
+- 🤖 **IA no dia a dia:** uso o **Claude Code** diariamente, com uma skill própria para GeneXus 8 que documenta as armadilhas da plataforma e outra, pública, para documentos fiscais ([fiscal-brasil](https://github.com/damianrey/fiscal-brasil))
 - 🎓 Tecnólogo em ADS (CEUNSP, 2025) · **GeneXus 18 Junior Analyst** (certificação oficial, 2024)
 - 📍 Laranjal Paulista, SP
 
@@ -33,14 +33,22 @@ Diagnóstico **offline** de XMLs de NF-e, NFC-e e CT-e. Aponta o que está errad
 </td>
 <td width="50%" valign="top">
 
+### 🤖 [fiscal-brasil](https://github.com/damianrey/fiscal-brasil)
+Skill para o **Claude Code** sobre NF-e, NFC-e, CT-e, rejeições da SEFAZ e Reforma Tributária (IBS/CBS). Obriga a IA a conferir cada campo e regra no XSD, na NT ou no MOC antes de codar, e documenta as armadilhas reais dos leiautes da RTC.
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🗄️ [DBKeeper](https://github.com/damianrey/DBKeeper)
 Backups agendados de **SQL Server** e **MySQL** na bandeja do Windows, com verificação de cada backup, retenção automática, restauração guiada e modo linha de comando.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📈 [Kriterion](https://github.com/damianrey/kriterion)
@@ -49,6 +57,8 @@ Comparador de investimentos: renda fixa, ações do Brasil e dos EUA, FIIs e ETF
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎧 [refrain](https://github.com/damianrey/refrain)
